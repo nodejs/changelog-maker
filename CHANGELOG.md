@@ -1,3 +1,9 @@
+## [5.1.4](https://github.com/nodejs/changelog-maker/compare/v5.1.3...v5.1.4) (2026-11-28)
+
+### Bug Fixes
+
+* keep revert marker in messageonly format ([#293](https://github.com/nodejs/changelog-maker/issues/293)) ([530af85](https://github.com/nodejs/changelog-maker/commit/530af85b1d0e24a57f7c20a870f9d1068e08e41a))
+
 ## [5.1.3](https://github.com/nodejs/changelog-maker/compare/v5.1.2...v5.1.3) (2026-11-20)
 
 ### Trivial Changes
