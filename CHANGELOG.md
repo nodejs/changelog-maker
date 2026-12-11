@@ -1,3 +1,9 @@
+## [5.1.5](https://github.com/nodejs/changelog-maker/compare/v5.1.4...v5.1.5) (2026-12-11)
+
+### Trivial Changes
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#294](https://github.com/nodejs/changelog-maker/issues/294)) ([8e5dd6f](https://github.com/nodejs/changelog-maker/commit/8e5dd6f35545565671d6c33eb6b7bf3d6448f118))
+
 ## [5.1.4](https://github.com/nodejs/changelog-maker/compare/v5.1.3...v5.1.4) (2026-11-28)
 
 ### Bug Fixes
