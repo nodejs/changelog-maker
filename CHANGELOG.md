@@ -1,3 +1,9 @@
+## [5.1.6](https://github.com/nodejs/changelog-maker/compare/v5.1.5...v5.1.6) (2027-01-01)
+
+### Trivial Changes
+
+* **deps:** bump actions/setup-node ([#296](https://github.com/nodejs/changelog-maker/issues/296)) ([f894c69](https://github.com/nodejs/changelog-maker/commit/f894c6957931cf8d0dbb3c3f27d0bdcb8e7ddd7d))
+
 ## [5.1.5](https://github.com/nodejs/changelog-maker/compare/v5.1.4...v5.1.5) (2026-12-11)
 
 ### Trivial Changes
