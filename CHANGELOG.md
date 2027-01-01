@@ -1,3 +1,9 @@
+## [5.1.7](https://github.com/nodejs/changelog-maker/compare/v5.1.6...v5.1.7) (2027-01-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump js-yaml from 4.3.2 to 4.3.3 ([#297](https://github.com/nodejs/changelog-maker/issues/297)) ([d348671](https://github.com/nodejs/changelog-maker/commit/d3486711b26ed82d2a1c42522884a19478bd8609))
+
 ## [5.1.6](https://github.com/nodejs/changelog-maker/compare/v5.1.5...v5.1.6) (2027-01-01)
 
 ### Trivial Changes
